@@ -1,0 +1,9 @@
+﻿target/
+*.class
+*.jar
+.idea/
+.vscode/
+*.log
+.env
+.env.*
+!.env.example
